@@ -1,0 +1,7 @@
+out/
+__pycache__/
+*.pyc
+blind/
+kit/
+research/
+blind-prep.py
